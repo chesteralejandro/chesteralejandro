@@ -7,7 +7,7 @@ I focus on building simple and reliable web applications with JavaScript.
 <br/>
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?color=FFC107&lines=Study.;Practice.;Refine.;Explore.;Build.;Experiment.;Evolve." />
+<img src="https://readme-typing-svg.herokuapp.com/?color=FFC107&lines=Study.;Practice.;Refine.;Experiment.;Build.;Progress." />
 
 <br/>
 
@@ -18,10 +18,10 @@ I focus on building simple and reliable web applications with JavaScript.
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="35" alt="css logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="35" alt="tailwindcss logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="35" alt="javascript logo"  />
   <img width="12" />
+  <!-- <img src="https://skillicons.dev/icons?i=tailwind" height="35" alt="tailwindcss logo"  />
+  <img width="12" /> -->
   <img src="https://skillicons.dev/icons?i=nodejs" height="35" alt="nodejs logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=express" height="35" alt="express logo"  />
